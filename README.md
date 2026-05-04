@@ -1,16 +1,41 @@
-# React + Vite
+# Movie Watchlist App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Live Demo: https://gentle-cassata-9f5f86.netlify.app
 
-Currently, two official plugins are available:
+A simple React movie watchlist app built during a workshop. Users can add movies, search the list, and reset the saved watchlist. The app also persists movies in `localStorage` so the list stays available after reload.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Add new movies to your watchlist
+- Search movies by title
+- Reset the list and clear saved movies
+- Persistent storage using browser `localStorage`
+- Responsive layout and basic styling
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Project Structure
 
-## Expanding the ESLint configuration
+- `src/App.jsx` - main app logic and state management
+- `src/Movieitem.jsx` - movie list item component
+- `src/App.css` - app styling
+- `src/main.jsx` - React entry point
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run Locally
+
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
+3. Open the app in your browser at the local URL shown in the terminal.
+
+## Deployment
+
+This project is deployed and available at the link above.
+
+## Notes
+
+- The reset button clears both the displayed movie list and the saved movies in `localStorage`.
+- Search is case-insensitive and trims whitespace.
