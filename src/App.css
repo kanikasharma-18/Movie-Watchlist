@@ -1,0 +1,80 @@
+:root {
+  color: black;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+div {
+  max-width: 640px;
+  margin: 50px auto;
+  padding: 50px;
+  background: #ffffff;
+  border-radius: 1.25rem;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: 40px;
+  letter-spacing: 1px;
+  color: #0f172a;
+}
+
+input[type='text'] {
+  width: 90%;
+  max-width: 90%;
+  margin: 0.5rem 0 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.9rem;
+  background: #f8fafc;
+  color: #0f172a;
+  font-size: 1rem;
+}
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 0.85rem;
+  padding: 0.9rem 1.25rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+button:first-of-type {
+  background: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 12px 24px rgba(37, 99, 235, 0.18);
+}
+
+button:last-of-type {
+  margin-left: 0.75rem;
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+button:first-of-type:hover{
+    background-color: rgb(23, 23, 244);
+}
+
+button:last-of-type:hover {
+  background: #cbd5e1;
+}
+@media (max-width: 560px) {
+  div {
+    margin: 1.25rem;
+    padding: 1.25rem;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  button:last-of-type {
+    margin-left: 0;
+    margin-top: 0.75rem;
+  }
+}
